@@ -1,4 +1,4 @@
-## The list below describes the front matter that can be used on blog posts
+### The list below describes the front matter that can be used on blog posts
 
 * `title` (required)
 * `layout` (required) - must be set to `post` for blog posts
@@ -7,6 +7,8 @@
 * `date` - if set to a future date the post will not show on the website
 * `author`
 * `tags` - a list of tags (see below)
+
+You're not restricted to only this list, but the ones listed above show a combination of those that are required for use across the wider site. 
 
 ### Lists
 
