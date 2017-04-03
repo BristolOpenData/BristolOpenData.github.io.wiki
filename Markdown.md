@@ -1,4 +1,4 @@
-To view the markdown used here, click the edit button to look at the code behind.
+_To view the markdown used here, click the edit button to look at the code behind, then hit your back button rather than saving any changes_
 
 Text can be **bold**, _italic_, or ~~strikethrough~~.
 
